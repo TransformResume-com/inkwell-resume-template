@@ -10,6 +10,14 @@
 
 A one-page A4 resume for content writers, editors, copywriters and journalists in India. A centred serif name with a short role line and one contact line opens a single column with thin bronze dividers. A selected writing list shows each piece with its outlet, kind and word count, followed by experience, education and skills. No photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for content writers, editors, copywriters and journalists in India.
+
+## Keywords
+
+Inkwell resume template, Inkwell resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
